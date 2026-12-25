@@ -1,0 +1,13 @@
+--- app.js (before)
++++ app.js (after)
+@@ -13,8 +13,8 @@
+     if (!user) return send(401, { error: 'log in first' });
+     const m = req.url.match(/^\/notes\/(\d+)$/);
+     const note = m && notes.get(Number(m[1]));
+-    // BUG: checks that you are logged in, not that the note is yours.
+-    if (!note) return send(404, { error: 'not found' });
++    // Someone else's note looks exactly like a missing one, so ids can't be probed.
++    if (!note || note.owner !== user) return send(404, { error: 'not found' });
+     send(200, note);
+   });
+ }

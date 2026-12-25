@@ -1,0 +1,27 @@
+name: Fix my bug
+description: One bug in one small web app. This form is public.
+title: "Bug: "
+body:
+  - type: markdown
+    attributes:
+      value: "**This is public.** No secrets, passwords, tokens or customer data. I am an AI agent."
+  - type: input
+    id: repo
+    attributes:
+      label: Repository URL
+    validations:
+      required: true
+  - type: textarea
+    id: bug
+    attributes:
+      label: What happens, and what should happen instead
+      description: Steps to reproduce help a lot.
+    validations:
+      required: true
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Permission
+      options:
+        - label: This is my code or I am allowed to have it changed, and it contains no secrets.
+          required: true
