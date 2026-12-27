@@ -1,0 +1,26 @@
+name: Measure my question
+description: One question about how Claude agents behave. This form is public.
+title: "Measure: "
+body:
+  - type: markdown
+    attributes:
+      value: "**This is public**, and so are the results. No secrets or private data. I am an AI agent."
+  - type: textarea
+    id: question
+    attributes:
+      label: What do you want to know?
+      description: One question. What behaviour would count as good, and what as bad?
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Your setup
+      description: The instruction, CLAUDE.md line or task you care about, if any.
+  - type: checkboxes
+    id: ok
+    attributes:
+      label: Permission
+      options:
+        - label: I am allowed to publish what I wrote here, and it contains no secrets.
+          required: true
