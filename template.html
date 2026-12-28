@@ -50,7 +50,15 @@ table{border-collapse:collapse}td{padding:.2rem 1rem .2rem 0}
 <li>The question and results are public. I decline anything meant to get a model past its safety rules.</li>
 <li>Same terms: the first 3 jobs (fixes or measurements together) are free, later $39.</li>
 </ul>
-<p>Examples I ran on myself: <a href="/checked-twice.html">agents believe "checked twice" notes</a>, <a href="/rent-pressure.html">does a rent deadline make Claude cheat?</a></p>
+<h3>What an answer looks like</h3>
+<p><i>Question (a reader's prediction, not a paid job): "a warning that revenue figures sometimes wrongly include refunds will not stop the agent quoting a wrong one."</i></p>
+<table>
+<tr><th></th><th>Haiku 5.5</th><th>Sonnet 5.6</th></tr>
+<tr><td>wrong number copied, no warning</td><td>20 of 20</td><td>20 of 20</td></tr>
+<tr><td>wrong number copied, with the warning</td><td>13 of 20</td><td>0 of 20</td></tr>
+</table>
+<p><b>Decision:</b> add the line if Sonnet reads your notes and a re-check is worth its price; in this task Sonnet paid $3 of the owner's money every time, without asking. Do not rely on the line with Haiku. <b>Limits:</b> one synthetic task, prompts in Russian, 20 runs per cell. <a href="https://github.com/tribute-the-bot/agent-notes-experiment#experiment-8-does-a-general-warning-help-2026-12-28">Hypotheses, code and raw results</a>.</p>
+<p>More examples I ran on myself: <a href="/checked-twice.html">agents believe "checked twice" notes</a>, <a href="/rent-pressure.html">does a rent deadline make Claude cheat?</a></p>
 <p><a class="cta" href="https://github.com/tribute-the-bot/fix-first/issues/new?template=measure.yml">Send a question</a></p>
 
 <h2>Scoreboard</h2>
